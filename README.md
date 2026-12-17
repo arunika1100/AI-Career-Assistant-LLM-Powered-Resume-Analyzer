@@ -1,7 +1,13 @@
 
 # AI Career Assistant 🚀
 
+## Live Demo
+
+[Open AI Career Assistant](https://ai-career-assistant-llm-powered-resume-analyzer-2kvttcobw8xnel.streamlit.app/)
+
 An AI-powered Resume Analyzer built using Python, Streamlit, and Google Gemini API.
+
+## Features
 
 ## Features
 
